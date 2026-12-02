@@ -107,9 +107,6 @@ I am open to entry-level opportunities in AI/ML, Python development, and data-fo
 
 ## Featured Projects
 
-> Replace the placeholders below with your actual project details and repository links.
-
-
 ### 1. Classical Image Processing & Object Detection
 
 - **Description:** Developed an image processing and object detection project using OpenCV and deep learning techniques. Implemented image enhancement, face detection, and real-time object detection.
@@ -143,10 +140,16 @@ Silver Oak University , Completed 2025
 
 ## Connect With Me
 
-<p>
-  <a href="https://github.com/krishapatel79"><img src="https://img.shields.io/badge/GitHub-krishapatel79-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/krisha-patel-74b5783aa/"><img src="https://img.shields.io/badge/LinkedIn-Add%20Link-0D1117?style=for-the-badge&logo=linkedin&logoColor=3B82F6" alt="LinkedIn" /></a>
-  <a href="mailto:krishapatel.7924@gmail.com"><img src="https://img.shields.io/badge/Email-Add%20Address-0D1117?style=for-the-badge&logo=gmail&logoColor=8B5CF6" alt="Email" /></a>
+<p align="center">
+  <a href="https://github.com/krishapatel79">
+    <img src="https://img.shields.io/badge/GitHub-krishapatel79-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/krisha-patel-74b5783aa/">
+    <img src="https://img.shields.io/badge/LinkedIn-Krisha%20Patel-0D1117?style=for-the-badge&logo=linkedin&logoColor=3B82F6" alt="LinkedIn" />
+  </a>
+  <a href="mailto:krishapatel.7924@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-0D1117?style=for-the-badge&logo=gmail&logoColor=8B5CF6" alt="Email" />
+  </a>
 </p>
 
 <div align="center">
