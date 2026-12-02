@@ -1,7 +1,7 @@
 <!-- Header banner -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:3B82F6,100:8B5CF6&height=180&section=header&text=Krisha%20Patel&fontColor=FFFFFF&fontSize=48&fontAlignY=40&desc=AI%2FML%20Developer%20%7C%20Python%20Developer&descAlignY=62&descSize=18" alt="Krisha Patel " width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:3B82F6,100:8B5CF6&height=180&section=header&text=Krisha%20Patel&fontColor=FFFFFF&fontSize=48&fontAlignY=55" alt="Krisha Patel" width="100%" />
 
 <p>
   <img src="https://img.shields.io/badge/Python-3B82F6?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
