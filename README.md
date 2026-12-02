@@ -108,7 +108,8 @@ I am open to entry-level opportunities in AI/ML, Python development, and data-fo
 ## GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=krishapatel79&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=3B82F6&text_color=C9D1D9&ring_color=3B82F6&count_private=true" alt="Krisha Patel's GitHub Stats" width="100%" style="max-width: 495px;" />
+  <img src="https://github-readme-stats.vercel.app/api?username=krishapatel79&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishapatel79&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
 </div>
 
 ## GitHub Contribution Streak
