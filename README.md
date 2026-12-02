@@ -105,27 +105,6 @@ I am open to entry-level opportunities in AI/ML, Python development, and data-fo
 
 ---
 
-## GitHub Statistics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=krishapatel79&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishapatel79&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</div>
-
-## GitHub Contribution Streak
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=krishapatel79&theme=dark&hide_border=true&background=0D1117&ring=8B5CF6&fire=3B82F6&currStreakLabel=3B82F6&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="Krisha Patel's GitHub Contribution Streak" width="100%" style="max-width: 495px;" />
-</div>
-
-## Most Used Programming Languages
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishapatel79&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9&langs_count=8" alt="Most used programming languages" width="100%" style="max-width: 495px;" />
-</div>
-
----
-
 ## Featured Projects
 
 > Replace the placeholders below with your actual project details and repository links.
